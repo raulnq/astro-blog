@@ -1,0 +1,11 @@
+---
+title: "Chema Alonso Appointed VP Product Management at Meta, Bolstering EMEA and LATAM Strategy"
+description: "Renowned Spanish hacker and ex-Telefónica executive, Chema Alonso, has made a high-profile move to Meta as Vice President of Product Management. This strategic appointment places him at the forefront of Meta's product development in Europe and Latin America, sparking significant discussion within the tech community."
+date: 2026-11-28
+tags: ["meta","chema alonso","product management","leadership","tech industry"]
+source: "https://www.youtube.com/watch?v=Ae1exTpIDFc"
+author: "midudev"
+---
+Chema Alonso, a prominent figure in the Spanish tech landscape known for his background as a hacker and former executive at Telefónica and Cloudflare, has officially joined Meta as Vice President of Product Management. The announcement, made by Alonso himself, details his new role within Meta's Central Products team, where he will report directly to Naomi Gleit, Head of Product. His responsibilities will primarily focus on product strategy and development across Europe and Latin America, marking a significant leadership appointment for the tech giant in these regions.
+
+Alonso's transition follows his tenure as VP at Cloudflare. While rumors of a dismissal circulated, sources close to the situation indicate that his departure was voluntary, potentially influenced by unfulfilled expectations regarding a Cloudflare office in Madrid, given his residence in Lisbon. The move has ignited a spirited debate within the tech community, with many celebrating his achievement as a testament to Spanish talent reaching global heights. Conversely, some criticisms regarding past product performance, such as Telefónica's Aura, and misinterpretations of his professional services pricing (e.g., 53 euros for a 20-minute consultation, not 3,000 euros), underscore a broader discussion on the perception of success and professional journeys in the industry. Despite varied opinions, his appointment to a crucial strategic role at Meta highlights a career trajectory marked by significant impact at top-tier global technology firms.
