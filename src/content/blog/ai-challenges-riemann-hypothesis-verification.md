@@ -1,0 +1,11 @@
+---
+title: "AI-Assisted Proof of Riemann Hypothesis Ignites Math Community, Raises Verification Questions"
+description: "A 41-day collaboration between Levent Alpagay and Claude produced a purported proof of the Riemann Hypothesis, rapidly advancing a 167-year-old challenge. The 17 million lines of Lean code, however, present unprecedented verification hurdles and raise questions about AI's role in complex mathematical discovery."
+date: 2026-11-28
+tags: ["artificial intelligence","mathematics","lean proof assistant","riemann hypothesis","proof verification"]
+source: "https://www.youtube.com/watch?v=Jatwf_XOncE"
+author: "Fireship"
+---
+On November 22, 2026, Levent Alpagay, previously noted for disproving the Jacobian Conjecture, announced a purported proof of the 167-year-old Riemann Hypothesis. This achievement, a 41-day collaboration with Anthropic's Claude AI, materialized as 17 million lines of Lean proof assistant code, contrasting sharply with Terrence Tao's recent prediction of a 2050 timeline for such a breakthrough. The Lean community validated the proof's legitimacy upon successful compilation, a rapid response that overshadowed a concurrent, rushed publication by the American Mathematical Society of Aleandro Masulo’s 940-page handwritten proof, which quickly faced challenges after AI-assisted scrutiny.
+
+Despite compilation success, Alpagay’s proof faced immediate verification hurdles. An `any_geometry` function that always returned true was flagged, though later deemed "leftover slop" with limited dependency. More broadly, the 17 million lines of Lean, described by Alpagay as "garbage," lack a human-readable interpretation, posing significant verification challenges. This incident is compounded by Anthropic's parallel announcement: Claude, listed as the sole author, purportedly proved the 47-year-old VP vs VNP conjecture with 73,000 lines of Lean, entirely unverified by human mathematicians. While the Riemann Hypothesis's potential truth doesn't immediately alter existing systems, these events dramatically accelerate the timeline for complex mathematical discovery and highlight critical questions regarding the role, verification, and comprehension of AI-generated proofs in foundational research. Alpagay's $1 million Clay Institute bounty remains pending due to established publication and review protocols.
