@@ -1,0 +1,11 @@
+---
+title: "Software Engineering Luminaries Agree: Make Being Wrong Cheap"
+description: "Synthesizing insights from over 40 industry leaders, veteran engineer Dave Farley outlines five core practices to optimize software development for rapid learning over rigid planning."
+date: 2026-12-06
+tags: ["software engineering","continuous delivery","agile","devops","tdd"]
+source: "https://www.youtube.com/watch?v=p_Gz-FDv-6I"
+author: "Modern Software Engineering"
+---
+Analyzing conversations with more than 40 prominent software figures—including Kent Beck, Martin Fowler, and Jez Humble—industry veteran Dave Farley has identified a unifying foundational principle across otherwise divergent methodologies: acknowledge that initial assumptions are likely incorrect and architect workflows to discover errors quickly and cheaply. Traditional enterprise planning often operates on the assumption of upfront accuracy, resulting in costly late-stage corrections. In contrast, elite engineering organizations treat failure as an inexpensive telemetry mechanism, shortening feedback loops to validate design and product assumptions iteratively rather than relying on heavy up-front specifications or speculative architectural options.
+
+To operationalize this philosophy, Farley outlines five practical steps drawn from his expert interviews: shrinking incremental changes to isolate variables, ensuring feedback mechanisms measure true business outcomes rather than vanity metrics (such as raw velocity), treating friction in testing or deployment pipelines as diagnostic signals of design flaws, deferring irreversible architectural commitments until necessary, and optimizing organizational systems for human learning rather than rigid individual metrics. Furthermore, Farley warns that the advent of AI-assisted coding amplifies these imperatives; without robust modular boundaries and accelerated feedback loops, AI tools simply accelerate the generation of legacy technical debt and unmaintainable haunted codebases.
